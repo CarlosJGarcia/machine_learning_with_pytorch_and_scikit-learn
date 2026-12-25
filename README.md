@@ -1,8 +1,8 @@
-# Machine Learning con PyTorch y Scikit-Learn
-Sebastian Raschka
+# Machine Learning with PyTorch and Scikit-Learn
+Sebastian Raschka, Yuxi (Hayden) Liu and Vahid Mirjalili
 
-Zaragoza, Logroño, Reinach y Basel \
-Enero 2026 - Marzo 2026
+Zaragoza, Logroño, Reinach and Basel \
+January 2026 - December 2026
 
 | # | Ejemplo | Dataset | Código |
 | :--- | :--- | :--- | :--- |
